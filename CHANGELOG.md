@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-19)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`76f2fcb`](https://github.com/stdlib-js/stdlib/commit/76f2fcbab3b3a8b87e02f52783155dc5f1ffb3db) - **docs:** fix examples [(#17648)](https://github.com/stdlib-js/stdlib/pull/17648) _(by Aniket Rana)_
 -   [`d3eaad3`](https://github.com/stdlib-js/stdlib/commit/d3eaad35f633c731ce8112190d74bb2a7577e1e8) - **chore:** clean-up [(#15039)](https://github.com/stdlib-js/stdlib/pull/15039) _(by Philipp Burckhardt, Athan Reines)_
 -   [`9edee4e`](https://github.com/stdlib-js/stdlib/commit/9edee4e5d9d587d8fba9721795c70d0018c27496) - **test:** migrate `stats/base/dists/chi/logpdf` to ULP-based assertions [(#14839)](https://github.com/stdlib-js/stdlib/pull/14839) _(by Athan Reines)_
 -   [`35566af`](https://github.com/stdlib-js/stdlib/commit/35566af0add64775e60422fd16e50e1bec3947e7) - **docs:** fix C examples in READMEs [(#11229)](https://github.com/stdlib-js/stdlib/pull/11229) _(by anee3, Athan Reines)_
@@ -28,8 +29,9 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Aniket Rana
 -   Athan Reines
 -   Om-A-osc
 -   Philipp Burckhardt
